@@ -10,3 +10,6 @@ Simple 2D platformer game made with Godot.
 - Assets
 - Player
 - Levels
+
+## Play the game online here
+https://shaima-das.github.io/Quick-Escape-Web/
